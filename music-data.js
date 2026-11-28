@@ -1,5 +1,17 @@
 window.musicLogs = [
   {
+    "title": "Butterglory - Crumble",
+    "slug": "music-logs/butterglory---crumble",
+    "description": "Listen Date: 28/11/2026 | Rating: 4.5",
+    "listenDate": "28/11/2026",
+    "cover": "https://i.discogs.com/OhSxQ6fBSx8VVLIp_HgJPjQTCQwRxv9br58XkxWZiCQ/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTg0/MzMtMTU5MDYwODg2/MC02MjY5LmpwZWc.jpeg",
+    "releaseYear": "1994",
+    "country": "",
+    "label": "",
+    "trackCount": 15,
+    "runtime": ""
+  },
+  {
     "title": "少年ナイフ = Shonen Knife - 712",
     "slug": "music-logs/少年ナイフ-=-shonen-knife---712",
     "description": "Listen Date: 27/11/2026 | Rating: 4",
