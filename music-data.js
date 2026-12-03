@@ -1,8 +1,44 @@
 window.musicLogs = [
   {
+    "title": "Nirosta Steel - My Skyscraper",
+    "slug": "music-logs/nirosta-steel---my-skyscraper",
+    "description": "Listen Date: 01/12/2026 | Rating: 4",
+    "listenDate": "01/12/2026",
+    "cover": "https://i.discogs.com/cVIqm0AuFXpnzT_XH9OTftPnAVPRkuKPCI_L3Je4rgo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDUw/MzQ2LTE3ODk2MjQ4/ODgtMjAwNy5qcGVn.jpeg",
+    "releaseYear": "2026",
+    "country": "",
+    "label": "",
+    "trackCount": 17,
+    "runtime": ""
+  },
+  {
+    "title": "Hajime Tachibana - H",
+    "slug": "music-logs/hajime-tachibana---h",
+    "description": "Listen Date: 30/11/2026 | Rating: 3.5",
+    "listenDate": "30/11/2026",
+    "cover": "https://i.discogs.com/IQq36-05ajmZr3EEPlDLaN7T7M3PKwyFd4sh-fzU3hY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTcy/MjQtMTMyNTI0MDg1/My5qcGVn.jpeg",
+    "releaseYear": "1982",
+    "country": "",
+    "label": "",
+    "trackCount": 11,
+    "runtime": ""
+  },
+  {
+    "title": "Ween - Shinola Vol. 2",
+    "slug": "music-logs/ween---shinola-vol.-2",
+    "description": "Listen Date: 29/11/2026 | Rating: 4.5",
+    "listenDate": "29/11/2026",
+    "cover": "https://i.discogs.com/UqGBcCgUiQpQ0mIbF74gtSBvE_l27pYRllmkb9f81m4/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTQy/MDg5LTE3OTU1Njk2/OTktMTcwOC5qcGVn.jpeg",
+    "releaseYear": "2026",
+    "country": "",
+    "label": "",
+    "trackCount": 21,
+    "runtime": ""
+  },
+  {
     "title": "Butterglory - Crumble",
     "slug": "music-logs/butterglory---crumble",
-    "description": "Listen Date: 28/11/2026 | Rating: 4.5",
+    "description": "Listen Date: 28/11/2026 | Rating: 4",
     "listenDate": "28/11/2026",
     "cover": "https://i.discogs.com/OhSxQ6fBSx8VVLIp_HgJPjQTCQwRxv9br58XkxWZiCQ/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTg0/MzMtMTU5MDYwODg2/MC02MjY5LmpwZWc.jpeg",
     "releaseYear": "1994",
