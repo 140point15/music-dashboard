@@ -1,5 +1,29 @@
 window.musicLogs = [
   {
+    "title": "Leech (13) - Data Horde",
+    "slug": "music-logs/leech-(13)---data-horde",
+    "description": "Listen Date: 03/12/2026 | Rating: 2.5",
+    "listenDate": "03/12/2026",
+    "cover": "https://i.discogs.com/PBScMIgKFUDhxdKCXwiUhylVJT7syJvtadFwKWHTB1k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDM0/MTc2LTE1Njg0MjMy/NzQtOTcxMy5qcGVn.jpeg",
+    "releaseYear": "2019",
+    "country": "CH",
+    "label": "Peak Oil",
+    "trackCount": 6,
+    "runtime": ""
+  },
+  {
+    "title": "Tía Rosa - Thirteen Automatic Dreams",
+    "slug": "music-logs/tía-rosa---thirteen-automatic-dreams",
+    "description": "Listen Date: 02/12/2026 | Rating: 3.5",
+    "listenDate": "02/12/2026",
+    "cover": "https://i.discogs.com/WnbG1NNU8TLN6F5puGaqCNrN7-8_S3Bqjv3WZCkTalo/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTk1/OTA0LTE3OTQzNDc1/MTYtMzY5My5qcGVn.jpeg",
+    "releaseYear": "2026",
+    "country": "",
+    "label": "K",
+    "trackCount": 13,
+    "runtime": ""
+  },
+  {
     "title": "Nirosta Steel - My Skyscraper",
     "slug": "music-logs/nirosta-steel---my-skyscraper",
     "description": "Listen Date: 01/12/2026 | Rating: 4",
@@ -684,18 +708,6 @@ window.musicLogs = [
     "runtime": ""
   },
   {
-    "title": "Masakatsu Takagi - pia pia",
-    "slug": "music-logs/masakatsu-takagi---pia-pia",
-    "description": "Listen Date: 06/10/2026 | Rating: 3",
-    "listenDate": "06/10/2026",
-    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs4jpI65V8CCFQ6tHBBrIVKrU5oGAM3wqqeghaU-vI5Df4k_05MGHYTiQ&s=10",
-    "releaseYear": "2026",
-    "country": "JP",
-    "label": "Carpark Records",
-    "trackCount": 18,
-    "runtime": ""
-  },
-  {
     "title": "Hakushi Hasegawa - 夢の骨が襲いかかる！",
     "slug": "music-logs/hakushi-hasegawa---夢の骨が襲いかかる！",
     "description": "Listen Date: 06/10/2026 | Rating: 3",
@@ -705,6 +717,18 @@ window.musicLogs = [
     "country": "JP",
     "label": "Music Mine",
     "trackCount": 7,
+    "runtime": ""
+  },
+  {
+    "title": "Masakatsu Takagi - pia pia",
+    "slug": "music-logs/masakatsu-takagi---pia-pia",
+    "description": "Listen Date: 06/10/2026 | Rating: 3",
+    "listenDate": "06/10/2026",
+    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs4jpI65V8CCFQ6tHBBrIVKrU5oGAM3wqqeghaU-vI5Df4k_05MGHYTiQ&s=10",
+    "releaseYear": "2026",
+    "country": "JP",
+    "label": "Carpark Records",
+    "trackCount": 18,
     "runtime": ""
   },
   {
