@@ -1,5 +1,17 @@
 window.musicLogs = [
   {
+    "title": "Lamp (7) - そよ風アパートメント201",
+    "slug": "music-logs/lamp-(7)---そよ風アパートメント201",
+    "description": "Listen Date: 04/12/2026 | Rating: 4",
+    "listenDate": "04/12/2026",
+    "cover": "https://i.discogs.com/pQRFBEW_beaR0Rk2UZMg4kxfG0cRoHm3EWwMwnRsn2s/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjAx/NzU2LTE1MTE3NTU2/NTMtNTE3Ni5qcGVn.jpeg",
+    "releaseYear": "2003",
+    "country": "JP",
+    "label": "",
+    "trackCount": 6,
+    "runtime": ""
+  },
+  {
     "title": "Leech (13) - Data Horde",
     "slug": "music-logs/leech-(13)---data-horde",
     "description": "Listen Date: 03/12/2026 | Rating: 2.5",
