@@ -1,5 +1,17 @@
 window.musicLogs = [
   {
+    "title": "The Tubs (3) - Hard Life",
+    "slug": "music-logs/the-tubs-(3)---hard-life",
+    "description": "Listen Date: 05/12/2026 | Rating: 2",
+    "listenDate": "05/12/2026",
+    "cover": "https://i.discogs.com/WBQqW6n4vTaSf0Wa3JjyMjWaZlyAO_TPyJrqse7070E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDA0/ODAzLTE3OTA5NDg1/ODktNDE5Mi5qcGVn.jpeg",
+    "releaseYear": "2026",
+    "country": "NO",
+    "label": "",
+    "trackCount": 12,
+    "runtime": ""
+  },
+  {
     "title": "Lamp (7) - そよ風アパートメント201",
     "slug": "music-logs/lamp-(7)---そよ風アパートメント201",
     "description": "Listen Date: 04/12/2026 | Rating: 4",
@@ -720,18 +732,6 @@ window.musicLogs = [
     "runtime": ""
   },
   {
-    "title": "Hakushi Hasegawa - 夢の骨が襲いかかる！",
-    "slug": "music-logs/hakushi-hasegawa---夢の骨が襲いかかる！",
-    "description": "Listen Date: 06/10/2026 | Rating: 3",
-    "listenDate": "06/10/2026",
-    "cover": "https://i.discogs.com/aai851eq3tJMtrp-w2JwXzBmZYwrBFE-KztuBl9Rtt0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTQx/OTU4LTE2NzY4MzE5/OTUtNjY4MC5qcGVn.jpeg",
-    "releaseYear": "2020",
-    "country": "JP",
-    "label": "Music Mine",
-    "trackCount": 7,
-    "runtime": ""
-  },
-  {
     "title": "Masakatsu Takagi - pia pia",
     "slug": "music-logs/masakatsu-takagi---pia-pia",
     "description": "Listen Date: 06/10/2026 | Rating: 3",
@@ -741,6 +741,18 @@ window.musicLogs = [
     "country": "JP",
     "label": "Carpark Records",
     "trackCount": 18,
+    "runtime": ""
+  },
+  {
+    "title": "Hakushi Hasegawa - 夢の骨が襲いかかる！",
+    "slug": "music-logs/hakushi-hasegawa---夢の骨が襲いかかる！",
+    "description": "Listen Date: 06/10/2026 | Rating: 3",
+    "listenDate": "06/10/2026",
+    "cover": "https://i.discogs.com/aai851eq3tJMtrp-w2JwXzBmZYwrBFE-KztuBl9Rtt0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTQx/OTU4LTE2NzY4MzE5/OTUtNjY4MC5qcGVn.jpeg",
+    "releaseYear": "2020",
+    "country": "JP",
+    "label": "Music Mine",
+    "trackCount": 7,
     "runtime": ""
   },
   {
