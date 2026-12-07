@@ -1,5 +1,29 @@
 window.musicLogs = [
   {
+    "title": "The Cindys - Love Century",
+    "slug": "music-logs/the-cindys---love-century",
+    "description": "Listen Date: 07/12/2026 | Rating: 4",
+    "listenDate": "07/12/2026",
+    "cover": "https://f4.bcbits.com/img/a2139629493_2.jpg",
+    "releaseYear": "2026",
+    "country": "UK",
+    "label": "",
+    "trackCount": 9,
+    "runtime": ""
+  },
+  {
+    "title": "Krill (4) - Secret Language",
+    "slug": "music-logs/krill-(4)---secret-language",
+    "description": "Listen Date: 06/12/2026 | Rating: 2",
+    "listenDate": "06/12/2026",
+    "cover": "https://i.discogs.com/aZznTA6i3FuzBrdJ9qHTLL79pT8z2madSrtzRFG9B8g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDE1/Njk4LTE3OTQ1Mjgx/ODItMTc4OC5qcGVn.jpeg",
+    "releaseYear": "2026",
+    "country": "",
+    "label": "Exploding In Sound Records",
+    "trackCount": 9,
+    "runtime": ""
+  },
+  {
     "title": "The Tubs (3) - Hard Life",
     "slug": "music-logs/the-tubs-(3)---hard-life",
     "description": "Listen Date: 05/12/2026 | Rating: 2",
