@@ -1,5 +1,29 @@
 window.musicLogs = [
   {
+    "title": "Ana Roxanne - ~ ~ ~",
+    "slug": "music-logs/ana-roxanne---~-~-~",
+    "description": "Listen Date: 09/12/2026 | Rating: 3",
+    "listenDate": "09/12/2026",
+    "cover": "https://i.discogs.com/Wcy5dRLYgpPFvrGzX_9areDwTvWUH-SanOU_9IO4LBM/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODg3/MjIyLTE3MTM1NjY0/MjctNTM1MS5qcGVn.jpeg",
+    "releaseYear": "2019",
+    "country": "",
+    "label": "",
+    "trackCount": 6,
+    "runtime": ""
+  },
+  {
+    "title": "Rapallo (2) - Merger",
+    "slug": "music-logs/rapallo-(2)---merger",
+    "description": "Listen Date: 08/12/2026 | Rating: 3",
+    "listenDate": "08/12/2026",
+    "cover": "https://i.discogs.com/bk2fvv_VRQ-OlxNklOvRL9KaBJRUQSpVm2gaSyRMr8E/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTkw/MTYxLTE3NzE4NjAz/MjEtMjE5NC5qcGVn.jpeg",
+    "releaseYear": "2026",
+    "country": "",
+    "label": "",
+    "trackCount": 10,
+    "runtime": ""
+  },
+  {
     "title": "The Cindys - Love Century",
     "slug": "music-logs/the-cindys---love-century",
     "description": "Listen Date: 07/12/2026 | Rating: 4",
