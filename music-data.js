@@ -1,5 +1,65 @@
 window.musicLogs = [
   {
+    "title": "Cleaners From Venus - Living With Victoria Grey",
+    "slug": "music-logs/cleaners-from-venus---living-with-victoria-grey",
+    "description": "Listen Date: 14/12/2026 | Rating: 4.5",
+    "listenDate": "14/12/2026",
+    "cover": "https://i.discogs.com/mthFrCOp8DNljePq9sg3jWzarI6ue5pK4o8a-n-l31c/rs:fit/g:sm/q:90/h:363/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjE0/MTktMTQ1MjE3MTM0/OS00MTEyLmpwZWc.jpeg",
+    "releaseYear": "1986",
+    "country": "",
+    "label": "",
+    "trackCount": 10,
+    "runtime": ""
+  },
+  {
+    "title": "Nigo - Ape Sounds",
+    "slug": "music-logs/nigo---ape-sounds",
+    "description": "Listen Date: 13/12/2026 | Rating: 3.5",
+    "listenDate": "13/12/2026",
+    "cover": "https://i.discogs.com/3C2XYjlETqt2LoeJ31I18JVXQo6HnhJuuynyRZVOWew/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NjMw/LTE1NzQ2MzA1MDMt/NjM5Ni5qcGVn.jpeg",
+    "releaseYear": "1999",
+    "country": "JP",
+    "label": "",
+    "trackCount": 12,
+    "runtime": ""
+  },
+  {
+    "title": "Yumi Matsutoya = 松任谷由実 - Before The Diamond Dust Fades...... = ダイアモンドダストが消えぬまに",
+    "slug": "music-logs/yumi-matsutoya-=-松任谷由実---before-the-diamond-dust-fades......-=-ダイアモンドダストが消えぬまに",
+    "description": "Listen Date: 12/12/2026 | Rating: 3.5",
+    "listenDate": "12/12/2026",
+    "cover": "https://i.discogs.com/O6E9VEIKoAjIsgNHrBEld_uVhVy1pp6AWxxQM-98TYo/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzY1/NTUtMTMzODYyNDU1/NS0zMjAwLmpwZWc.jpeg",
+    "releaseYear": "1987",
+    "country": "JP",
+    "label": "",
+    "trackCount": 10,
+    "runtime": ""
+  },
+  {
+    "title": "ko-ko-ya - Antique",
+    "slug": "music-logs/ko-ko-ya---antique",
+    "description": "Listen Date: 11/12/2026 | Rating: 3",
+    "listenDate": "11/12/2026",
+    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ78Yx3RafyYsJeQUqkNHN8GVu6LXzZ_6tCsN6otvwICPQypTgQ2Zs0MJj&s=10",
+    "releaseYear": "2008",
+    "country": "jp",
+    "label": "happiness records",
+    "trackCount": 14,
+    "runtime": ""
+  },
+  {
+    "title": "Four Tet - Ringer",
+    "slug": "music-logs/four-tet---ringer",
+    "description": "Listen Date: 10/12/2026 | Rating: 3",
+    "listenDate": "10/12/2026",
+    "cover": "https://i.discogs.com/xGFShAP24bPV4yH7-44MSen0GGvYD6K1NDBqmOfpiVU/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjc2/MTUtMTIwOTk2NTgy/MS5qcGVn.jpeg",
+    "releaseYear": "2008",
+    "country": "GB",
+    "label": "",
+    "trackCount": 4,
+    "runtime": ""
+  },
+  {
     "title": "Ana Roxanne - ~ ~ ~",
     "slug": "music-logs/ana-roxanne---~-~-~",
     "description": "Listen Date: 09/12/2026 | Rating: 3",
