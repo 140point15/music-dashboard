@@ -1,5 +1,29 @@
 window.musicLogs = [
   {
+    "title": "Frou Frou - Details",
+    "slug": "music-logs/frou-frou---details",
+    "description": "Listen Date: 16/12/2026 | Rating: 3.5",
+    "listenDate": "16/12/2026",
+    "cover": "https://i.discogs.com/Qee9q9FAbJOgP_q4oXLUWBQSvr3qYsaPUjkAPy3sebc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODEz/MjYtMTUzNjQxNzYz/NC0xMTQ5LmpwZWc.jpeg",
+    "releaseYear": "2002",
+    "country": "GB",
+    "label": "",
+    "trackCount": 13,
+    "runtime": ""
+  },
+  {
+    "title": "Snoweffect - Desktop Caffeine",
+    "slug": "music-logs/snoweffect---desktop-caffeine",
+    "description": "Listen Date: 15/12/2026 | Rating: 2.5",
+    "listenDate": "15/12/2026",
+    "cover": "https://i.discogs.com/mECrpt06xcwj7OaA9bMZ_TS873SFlMD4iMWDsrZZSfc/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MjQw/NC0xMzE2MzY4Mzk4/LmpwZWc.jpeg",
+    "releaseYear": "2001",
+    "country": "",
+    "label": "",
+    "trackCount": 12,
+    "runtime": ""
+  },
+  {
     "title": "Cleaners From Venus - Living With Victoria Grey",
     "slug": "music-logs/cleaners-from-venus---living-with-victoria-grey",
     "description": "Listen Date: 14/12/2026 | Rating: 4.5",
@@ -840,18 +864,6 @@ window.musicLogs = [
     "runtime": ""
   },
   {
-    "title": "Masakatsu Takagi - pia pia",
-    "slug": "music-logs/masakatsu-takagi---pia-pia",
-    "description": "Listen Date: 06/10/2026 | Rating: 3",
-    "listenDate": "06/10/2026",
-    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs4jpI65V8CCFQ6tHBBrIVKrU5oGAM3wqqeghaU-vI5Df4k_05MGHYTiQ&s=10",
-    "releaseYear": "2026",
-    "country": "JP",
-    "label": "Carpark Records",
-    "trackCount": 18,
-    "runtime": ""
-  },
-  {
     "title": "Hakushi Hasegawa - 夢の骨が襲いかかる！",
     "slug": "music-logs/hakushi-hasegawa---夢の骨が襲いかかる！",
     "description": "Listen Date: 06/10/2026 | Rating: 3",
@@ -861,6 +873,18 @@ window.musicLogs = [
     "country": "JP",
     "label": "Music Mine",
     "trackCount": 7,
+    "runtime": ""
+  },
+  {
+    "title": "Masakatsu Takagi - pia pia",
+    "slug": "music-logs/masakatsu-takagi---pia-pia",
+    "description": "Listen Date: 06/10/2026 | Rating: 3",
+    "listenDate": "06/10/2026",
+    "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs4jpI65V8CCFQ6tHBBrIVKrU5oGAM3wqqeghaU-vI5Df4k_05MGHYTiQ&s=10",
+    "releaseYear": "2026",
+    "country": "JP",
+    "label": "Carpark Records",
+    "trackCount": 18,
     "runtime": ""
   },
   {
