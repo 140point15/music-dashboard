@@ -1,5 +1,29 @@
 window.musicLogs = [
   {
+    "title": "フレネシ - ゲンダイ",
+    "slug": "music-logs/フレネシ---ゲンダイ",
+    "description": "Listen Date: 18/12/2026 | Rating: 4",
+    "listenDate": "18/12/2026",
+    "cover": "https://i.discogs.com/q_whlVbfJ4t2leAt7vCGawJ09aDlUoJFtqDORzhUtbM/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NTQw/MzgtMTU5ODM5NDI1/Mi04OTE3LmpwZWc.jpeg",
+    "releaseYear": "2012",
+    "country": "",
+    "label": "乙女音楽研究社",
+    "trackCount": 13,
+    "runtime": ""
+  },
+  {
+    "title": "Faye Wong - 是名王菲",
+    "slug": "music-logs/faye-wong---是名王菲",
+    "description": "Listen Date: 17/12/2026 | Rating: 3",
+    "listenDate": "17/12/2026",
+    "cover": "https://i.kfs.io/album/global/302787363,0v1/fit/500x500.jpg",
+    "releaseYear": "2026",
+    "country": "HK",
+    "label": "",
+    "trackCount": 8,
+    "runtime": ""
+  },
+  {
     "title": "Frou Frou - Details",
     "slug": "music-logs/frou-frou---details",
     "description": "Listen Date: 16/12/2026 | Rating: 3.5",
@@ -864,18 +888,6 @@ window.musicLogs = [
     "runtime": ""
   },
   {
-    "title": "Hakushi Hasegawa - 夢の骨が襲いかかる！",
-    "slug": "music-logs/hakushi-hasegawa---夢の骨が襲いかかる！",
-    "description": "Listen Date: 06/10/2026 | Rating: 3",
-    "listenDate": "06/10/2026",
-    "cover": "https://i.discogs.com/aai851eq3tJMtrp-w2JwXzBmZYwrBFE-KztuBl9Rtt0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTQx/OTU4LTE2NzY4MzE5/OTUtNjY4MC5qcGVn.jpeg",
-    "releaseYear": "2020",
-    "country": "JP",
-    "label": "Music Mine",
-    "trackCount": 7,
-    "runtime": ""
-  },
-  {
     "title": "Masakatsu Takagi - pia pia",
     "slug": "music-logs/masakatsu-takagi---pia-pia",
     "description": "Listen Date: 06/10/2026 | Rating: 3",
@@ -885,6 +897,18 @@ window.musicLogs = [
     "country": "JP",
     "label": "Carpark Records",
     "trackCount": 18,
+    "runtime": ""
+  },
+  {
+    "title": "Hakushi Hasegawa - 夢の骨が襲いかかる！",
+    "slug": "music-logs/hakushi-hasegawa---夢の骨が襲いかかる！",
+    "description": "Listen Date: 06/10/2026 | Rating: 3",
+    "listenDate": "06/10/2026",
+    "cover": "https://i.discogs.com/aai851eq3tJMtrp-w2JwXzBmZYwrBFE-KztuBl9Rtt0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTQx/OTU4LTE2NzY4MzE5/OTUtNjY4MC5qcGVn.jpeg",
+    "releaseYear": "2020",
+    "country": "JP",
+    "label": "Music Mine",
+    "trackCount": 7,
     "runtime": ""
   },
   {
