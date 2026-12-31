@@ -1,5 +1,17 @@
 window.musicLogs = [
   {
+    "title": "Television Personalities - ...And Don't The Kids Just Love It",
+    "slug": "music-logs/television-personalities---...and-don't-the-kids-just-love-it",
+    "description": "Listen Date: 31/12/2026 | Rating: 3",
+    "listenDate": "31/12/2026",
+    "cover": "https://i.discogs.com/xR7qjW5ktNqjDwDCTjCC_30bRl7zgjZBeN_QspAmnMo/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNzMx/OC0xMzM0NDIzMTc4/LmpwZWc.jpeg",
+    "releaseYear": "1981",
+    "country": "",
+    "label": "",
+    "trackCount": 14,
+    "runtime": ""
+  },
+  {
     "title": "Cianna - 微睡 Mellow Days",
     "slug": "music-logs/cianna---微睡-mellow-days",
     "description": "Listen Date: 30/12/2026 | Rating: 3.5",
